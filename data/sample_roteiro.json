@@ -1,0 +1,70 @@
+{
+  "topic": "A Queda do Império Romano",
+  "target_duration_min": 4,
+  "segments": [
+    {
+      "id": 1,
+      "voice": "3rd",
+      "text": "O Império Romano começou a enfraquecer a partir do século três, pressionado por crises econômicas, disputas internas e invasões constantes. A máquina que dominava o mundo conhecido já não funcionava com a mesma eficiência.",
+      "scene_description": "Aerial wide shot of the ancient Roman Forum in decline, crumbling marble columns, dusty roads, worried citizens in worn togas, dramatic golden sunset casting long shadows",
+      "characters": [],
+      "mood": "melancholic"
+    },
+    {
+      "id": 2,
+      "voice": "2nd",
+      "text": "Agora pensa comigo: como um império que parecia invencível começa a ruir de dentro para fora? Não é de um dia para o outro. É um desgaste lento, invisível, como ferrugem corroendo o metal por baixo da pintura.",
+      "scene_description": "Extreme close-up of an ancient Roman mosaic slowly cracking, individual tiles falling, symbolic of internal decay, dark dramatic macro photography with dim torchlight",
+      "characters": [],
+      "mood": "contemplative"
+    },
+    {
+      "id": 3,
+      "voice": "3rd",
+      "text": "No auge, Roma havia sido governada por um homem que entendia o peso do poder. Marco Aurélio governou com sabedoria estoica, escrevendo filosofia enquanto liderava exércitos. Mas esse equilíbrio não sobreviveu a seus sucessores.",
+      "scene_description": "Marcus Aurelius sitting in his imperial tent at night, writing by candlelight, surrounded by maps and scrolls, legions of soldiers visible through the tent entrance",
+      "characters": ["marcus_aurelius"],
+      "mood": "epic"
+    },
+    {
+      "id": 4,
+      "voice": "3rd",
+      "text": "O exército romano tornou-se caro demais para sustentar. Para pagar os soldados, os imperadores desvalorizaram a moeda, gerando inflação galopante. O povo empobreceu enquanto a máquina de guerra devorava os recursos do Estado.",
+      "scene_description": "Roman soldiers marching through a desolate landscape, their armor worn and mismatched, looking weary and underfed, dust and ash in the air, a once-great empire visibly struggling",
+      "characters": [],
+      "mood": "dramatic"
+    },
+    {
+      "id": 5,
+      "voice": "3rd",
+      "text": "Imperadores eram depostos com frequência. Em apenas cinquenta anos, mais de vinte homens ocuparam o trono. A instabilidade política corroía a autoridade central e abria espaço para ambições perigosas.",
+      "scene_description": "Roman Senate in chaos, senators in heated argument, marble halls filled with tension, torch flames flickering dramatically, shadows of conspirators on ancient walls",
+      "characters": [],
+      "mood": "dramatic"
+    },
+    {
+      "id": 6,
+      "voice": "1st",
+      "text": "Eu particularmente acho impressionante como os maiores impérios raramente caem apenas por ataques externos. Eles desmoronam internamente primeiro. A coesão social se perde, a confiança nas instituições evapora, e o restante é apenas consequência.",
+      "scene_description": "Contemplative overhead drone shot of ancient Roman aqueduct ruins, nature slowly reclaiming the massive stone structure, vines growing through cracks, peaceful yet melancholic",
+      "characters": [],
+      "mood": "contemplative"
+    },
+    {
+      "id": 7,
+      "voice": "3rd",
+      "text": "Em quatrocentos e setenta e seis depois de Cristo, o último imperador do Ocidente, Rômulo Augústulo, foi deposto pelo líder bárbaro Odoacro. Um adolescente impotente diante de um general que havia aprendido a guerra com os próprios romanos.",
+      "scene_description": "Young emperor Romulus Augustulus sitting on his imperial throne looking defeated and frightened, barbarian general Odoacer standing before him towering and confident, dramatic chiaroscuro lighting, historical oil painting style",
+      "characters": ["romulo_augustulo", "odoacro"],
+      "mood": "melancholic"
+    },
+    {
+      "id": 8,
+      "voice": "2nd",
+      "text": "E se você observar bem, o padrão se repete na história: estruturas gigantes colapsam quando perdem coesão interna. Não importa o tamanho do exército ou a grandeza das muralhas. Quando um império para de acreditar em si mesmo, a queda é apenas questão de tempo.",
+      "scene_description": "Time-lapse style sequence of Roman ruins being slowly reclaimed by nature, from grand marble temples to crumbling overgrown stones, beautiful and melancholic, the eternal cycle of rise and fall",
+      "characters": [],
+      "mood": "contemplative"
+    }
+  ]
+}

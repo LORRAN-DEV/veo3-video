@@ -1,0 +1,20 @@
+# ── Core ──────────────────────────────────────────────────────────────────
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+rich>=13.0.0
+tenacity>=8.0.0
+requests>=2.31.0
+
+# ── Modo TEST (gratuito, sem API key) ─────────────────────────────────────
+edge-tts>=6.1.0          # TTS gratuito via Microsoft Edge (narração + timestamps)
+# Pollinations.ai usa urllib nativo — sem pacote extra
+# FFmpeg não é pacote Python — instale separadamente:
+#   Windows : winget install ffmpeg
+#   macOS   : brew install ffmpeg
+#   Linux   : sudo apt install ffmpeg
+
+# ── Modo PROD ─────────────────────────────────────────────────────────────
+anthropic>=0.30.0        # Storyteller, CharacterCreator, IdeaCreator, PromptGenerator
+google-genai>=1.0.0      # Veo3 (gerador de vídeo)
+openai>=1.0.0            # DALL-E 3 (gerador de imagens)
+yt-dlp>=2024.1.1         # Pesquisa YouTube no IdeaCreator

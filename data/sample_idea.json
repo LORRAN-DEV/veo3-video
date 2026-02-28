@@ -1,0 +1,42 @@
+{
+  "topic": "A Queda do Império Romano",
+  "original_angle": "Enquanto a maioria dos documentários foca na invasão bárbara, este vídeo revela como o colapso começou de dentro: pela desvalorização da moeda, pela crise de identidade do povo romano e pela perda de confiança nas instituições — padrões que se repetem em impérios modernos.",
+  "hook": "O maior império que o mundo já viu não foi destruído por exércitos inimigos. Foi corroído por algo muito mais perigoso: ele mesmo.",
+  "target_audience": "Brasileiros curiosos sobre história e política, 22-40 anos, que consomem conteúdo reflexivo no YouTube",
+  "narrative_style": "Documentário reflexivo com três perspectivas narrativas alternadas: 3ª pessoa (narração histórica objetiva), 2ª pessoa (provocação direta ao espectador) e 1ª pessoa (opinião e análise do narrador)",
+  "estimated_duration_min": 4,
+  "key_themes": [
+    "crise econômica e inflação",
+    "instabilidade política e golpes",
+    "colapso da identidade coletiva",
+    "pressão bárbara como catalisador",
+    "legado e padrões históricos que se repetem"
+  ],
+  "research_query": "queda império romano documentário história",
+  "references": [
+    {
+      "title": "The Fall of Rome - A Complete History",
+      "view_count": 8400000,
+      "duration_seconds": 3240,
+      "channel": "History Time",
+      "url": "https://youtube.com/watch?v=example1",
+      "tags": ["rome", "history", "fall of rome", "ancient history"]
+    },
+    {
+      "title": "Por que o Império Romano caiu? | Nerdologia",
+      "view_count": 3200000,
+      "duration_seconds": 1380,
+      "channel": "Nerdologia",
+      "url": "https://youtube.com/watch?v=example2",
+      "tags": ["roma", "história", "império romano", "nerdologia"]
+    },
+    {
+      "title": "Rome's Fall: The Inside Story",
+      "view_count": 5700000,
+      "duration_seconds": 2760,
+      "channel": "Kings and Generals",
+      "url": "https://youtube.com/watch?v=example3",
+      "tags": ["rome", "ancient", "barbarians", "military history"]
+    }
+  ]
+}

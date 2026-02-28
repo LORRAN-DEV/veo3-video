@@ -1,0 +1,51 @@
+{
+  "episode_topic": "A Queda do Império Romano",
+  "visual_style": "pintura histórica realista estilo renascentista, paleta terrosa com ocres e sépia, iluminação dramática chiaroscuro, texturas de pedra e bronze",
+  "characters": [
+    {
+      "id": "romulo_augustulo",
+      "name": "Rômulo Augústulo",
+      "role": "Último imperador do Império Romano do Ocidente (deposto em 476 d.C.)",
+      "period": "Século V d.C.",
+      "appearance": {
+        "age_range": "14-16 anos",
+        "physical_description": "adolescente de traços delicados, cabelo castanho ondulado curto, olhos castanhos expressivos, pele clara mediterrânea, estatura média para a idade, semblante melancólico",
+        "clothing": "toga purpúrea imperial com bordas douradas, sandálias de couro, faixa de couro no braço direito, coroa de louros dourada sobre a cabeça",
+        "distinctive_features": "extremamente jovem para ser imperador — contraste entre a grandiosidade das vestes e a fragilidade do rosto de criança",
+        "art_style": "pintura a óleo realista estilo renascentista, tons quentes terrosos, iluminação lateral dramática chiaroscuro"
+      },
+      "reference_image_path": null,
+      "visual_prompt_token": "young Roman emperor Romulus Augustulus, 15-year-old boy, delicate Mediterranean features, short wavy brown hair, sad brown eyes, wearing imperial purple toga with gold borders and laurel crown, contrasting child face with imperial grandeur, realistic Renaissance oil painting style, warm ochre tones, dramatic chiaroscuro lighting"
+    },
+    {
+      "id": "odoacro",
+      "name": "Odoacro",
+      "role": "Líder bárbaro que depôs Rômulo Augústulo e tornou-se o primeiro rei da Itália",
+      "period": "Século V d.C.",
+      "appearance": {
+        "age_range": "42-48 anos",
+        "physical_description": "homem alto e robusto, cabelo loiro escuro com mechas grisalhas, barba curta aparada, cicatriz na sobrancelha esquerda, olhos azuis acinzentados frios e calculistas",
+        "clothing": "armadura de couro e metal bárbaro com detalhes romanos assimilados, capa de pele de lobo sobre os ombros, espada longa na cintura, botas de couro pesadas",
+        "distinctive_features": "combinação de brutalidade física com inteligência nos olhos — general que entendeu Roma melhor do que os próprios romanos",
+        "art_style": "pintura a óleo realista estilo renascentista, tons frios cinza-azulados, iluminação dramática lateral"
+      },
+      "reference_image_path": null,
+      "visual_prompt_token": "barbarian general Odoacer, 45-year-old imposing man, tall and muscular, dark blond hair with gray streaks, short trimmed beard, scar on left eyebrow, cold blue-gray eyes, wearing hybrid barbarian-Roman leather and metal armor, wolf fur cape, realistic Renaissance oil painting style, cool gray-blue tones, dramatic side lighting"
+    },
+    {
+      "id": "marcus_aurelius",
+      "name": "Marco Aurélio",
+      "role": "Imperador-filósofo — símbolo da Roma no auge, mencionado como contraponto à decadência",
+      "period": "Século II d.C.",
+      "appearance": {
+        "age_range": "50-58 anos",
+        "physical_description": "homem de meia-idade, cabelo e barba grisalhos espessos e encaracolados à moda grega, fronte alta, nariz proeminente romano, olhos castanhos pensativos e profundos, expressão serena e sábia",
+        "clothing": "toga imperial branca com detalhes púrpura, pauldrons de armadura dourada, anel de imperador, rolo de pergaminho nas mãos",
+        "distinctive_features": "expressão de sabedoria contemplativa — parece estar sempre refletindo sobre a filosofia estoica mesmo em meio ao caos",
+        "art_style": "pintura a óleo realista estilo renascentista clássico, paleta dourada e branca, luz suave e difusa"
+      },
+      "reference_image_path": null,
+      "visual_prompt_token": "Roman Emperor Marcus Aurelius, 55-year-old wise philosopher-emperor, thick curly gray hair and beard in Greek style, prominent Roman nose, deep thoughtful brown eyes, serene wise expression, wearing white imperial toga with purple trim and golden armor pauldrons, holding a scroll, realistic Renaissance oil painting style, golden white palette, soft diffuse light"
+    }
+  ]
+}
